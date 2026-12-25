@@ -65624,3 +65624,514 @@
 {"ts": "2026-07-17T16:19:34Z", "src": "bazos.sk", "brand": "Seat", "model": "Tarraco", "year": "2022", "price": 8589520.0, "currency": "HUF"}
 {"ts": "2026-07-17T16:19:34Z", "src": "bazos.sk", "brand": "Seat", "model": "Tarraco", "year": "2022", "price": 9245427.0, "currency": "HUF"}
 {"ts": "2026-07-17T16:19:34Z", "src": "bazos.sk", "brand": "Seat", "model": "Tarraco", "year": "2022", "price": 9579726.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 6968950.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC40", "year": "2019", "price": 8117414.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC40", "year": "2020", "price": 7746030.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC40", "year": "2021", "price": 7636853.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC40", "year": "2022", "price": 11005730.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC40", "year": "2023", "price": 10392873.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC40", "year": "2024", "price": 11839198.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC60", "year": "2009", "price": 3849620.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC60", "year": "2017", "price": 8228792.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC60", "year": "2018", "price": 8361639.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC60", "year": "2020", "price": 10802056.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC60", "year": "2021", "price": 13033294.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC60", "year": "2022", "price": 12139698.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC60", "year": "2023", "price": 12040522.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC60", "year": "2024", "price": 17644398.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC60", "year": "2025", "price": 19796736.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC60", "year": "2026", "price": 18193400.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "V60", "year": "2020", "price": 6234990.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "V60", "year": "2021", "price": 8612928.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "V60", "year": "2022", "price": 12106670.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "V60", "year": "2023", "price": 10972702.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "V60", "year": "2024", "price": 13005771.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "V60", "year": "2025", "price": 14186402.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "V60", "year": "2026", "price": 18085936.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "S60", "year": "2008", "price": 7156110.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "S60", "year": "2011", "price": 3115660.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "S60", "year": "2014", "price": 4400090.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "S60", "year": "2017", "price": 4220270.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "S60", "year": "2018", "price": 5941406.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "S60", "year": "2019", "price": 8950642.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "S60", "year": "2020", "price": 10602052.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "S60", "year": "2021", "price": 9756774.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "S60", "year": "2022", "price": 11908317.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "S60", "year": "2023", "price": 12388021.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "S60", "year": "2024", "price": 13211830.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC90", "year": "2018", "price": 11260781.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC90", "year": "2020", "price": 15959960.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC90", "year": "2021", "price": 15409490.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC90", "year": "2023", "price": 15956290.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC90", "year": "2024", "price": 19639393.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC90", "year": "2025", "price": 26284365.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Volvo", "model": "XC90", "year": "2026", "price": 33758979.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2010", "price": 2198210.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2011", "price": 3044099.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2013", "price": 3115660.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2014", "price": 1284063.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2015", "price": 3739526.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2016", "price": 4212930.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2017", "price": 4781749.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2018", "price": 4639544.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2019", "price": 5058819.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2021", "price": 6355114.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2023", "price": 6968950.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2024", "price": 7377713.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2025", "price": 8480907.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "ASX", "year": "2026", "price": 10073967.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Outlander", "year": "2013", "price": 3666130.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Outlander", "year": "2015", "price": 3152358.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Outlander", "year": "2016", "price": 4460030.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Outlander", "year": "2017", "price": 8952477.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Outlander", "year": "2018", "price": 4954230.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Outlander", "year": "2019", "price": 6845094.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Outlander", "year": "2020", "price": 7702910.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Outlander", "year": "2025", "price": 17570727.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Outlander", "year": "2026", "price": 17434302.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2018", "price": 5868010.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2019", "price": 6414810.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2020", "price": 5866175.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2021", "price": 7297122.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2022", "price": 6778120.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2023", "price": 8005806.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2024", "price": 9848475.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2025", "price": 11002060.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Space Star", "year": "2016", "price": 2018023.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Space Star", "year": "2017", "price": 2557850.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Space Star", "year": "2019", "price": 3666130.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Space Star", "year": "2020", "price": 3201900.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Space Star", "year": "2021", "price": 3666130.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Space Star", "year": "2022", "price": 4546882.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Space Star", "year": "2023", "price": 3976350.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Space Star", "year": "2024", "price": 4384362.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "Space Star", "year": "2025", "price": 5309650.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "L200", "year": "2006", "price": 4033110.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "L200", "year": "2011", "price": 3595670.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "L200", "year": "2012", "price": 6605273.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "L200", "year": "2014", "price": 5307631.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "L200", "year": "2015", "price": 8436870.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "L200", "year": "2017", "price": 8167965.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "L200", "year": "2018", "price": 8984496.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "L200", "year": "2019", "price": 9741484.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "L200", "year": "2020", "price": 8502926.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "L200", "year": "2021", "price": 10507297.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Mitsubishi", "model": "L200", "year": "2022", "price": 8734124.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2010", "price": 2016371.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2011", "price": 3651451.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2013", "price": 2748680.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2014", "price": 2812901.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2015", "price": 3189056.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2016", "price": 3482640.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2017", "price": 4767070.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2018", "price": 6601970.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2019", "price": 7042346.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2020", "price": 5317540.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2021", "price": 5787274.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulia", "year": "2016", "price": 5409285.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulia", "year": "2020", "price": 9264226.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulia", "year": "2021", "price": 10084610.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulia", "year": "2022", "price": 9366552.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulia", "year": "2024", "price": 24144531.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Giulia", "year": "2025", "price": 15226000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2017", "price": 7190361.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2018", "price": 7116155.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2019", "price": 21281170.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2020", "price": 9518653.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2021", "price": 10541133.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2022", "price": 7656945.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2024", "price": 12101777.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2026", "price": 18345330.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "MiTo", "year": "2008", "price": 2446288.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "MiTo", "year": "2009", "price": 3200983.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "MiTo", "year": "2010", "price": 1948663.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "MiTo", "year": "2011", "price": 1366817.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "MiTo", "year": "2012", "price": 2763971.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "MiTo", "year": "2013", "price": 2200045.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "MiTo", "year": "2014", "price": 1979857.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "MiTo", "year": "2015", "price": 2573141.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "MiTo", "year": "2016", "price": 2400293.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "MiTo", "year": "2017", "price": 3778426.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "MiTo", "year": "2018", "price": 2932170.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Tonale", "year": "2022", "price": 7960621.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Tonale", "year": "2023", "price": 8983460.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Tonale", "year": "2024", "price": 9970708.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Tonale", "year": "2025", "price": 13167242.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "ooyyo.com", "brand": "Alfa Romeo", "model": "Tonale", "year": "2026", "price": 16143450.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 6750000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC40", "year": "2019", "price": 6670000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC40", "year": "2020", "price": 7070000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC40", "year": "2021", "price": 6630000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC40", "year": "2022", "price": 7160000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC40", "year": "2023", "price": 6400000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC40", "year": "2026", "price": 13170000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2008", "price": 1870000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2009", "price": 2480000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2010", "price": 2490000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2011", "price": 2550000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2012", "price": 2690000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2013", "price": 3310000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2014", "price": 3050000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2015", "price": 2880000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2016", "price": 3950000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2017", "price": 3260000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2018", "price": 8970000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2019", "price": 7970000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2022", "price": 8130000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2023", "price": 14210000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2024", "price": 15860000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC60", "year": "2025", "price": 19050000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2011", "price": 2440000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2012", "price": 2810000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2013", "price": 2420000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2014", "price": 2720000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2015", "price": 3290000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2016", "price": 3200000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2017", "price": 3780000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2018", "price": 5190000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2019", "price": 5870000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2020", "price": 5650000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2021", "price": 6930000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2022", "price": 5140000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "V60", "year": "2023", "price": 12460000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2003", "price": 1100000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2004", "price": 1700000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2005", "price": 440000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2009", "price": 1190000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2011", "price": 2930000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2012", "price": 2310000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2014", "price": 4240000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2017", "price": 8010000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2018", "price": 4220000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2020", "price": 8620000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2021", "price": 8310000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2022", "price": 6590000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2023", "price": 14470000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "S60", "year": "2024", "price": 12290000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2003", "price": 330000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2004", "price": 2580000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2005", "price": 970000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2007", "price": 1590000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2009", "price": 1690000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2010", "price": 1830000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2011", "price": 3670000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2012", "price": 4130000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2014", "price": 5760000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2015", "price": 6670000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2016", "price": 6730000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2017", "price": 6940000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2018", "price": 6540000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2019", "price": 10000000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2020", "price": 10020000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2022", "price": 13090000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2024", "price": 16110000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Volvo", "model": "XC90", "year": "2026", "price": 24760000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "ASX", "year": "2010", "price": 1040000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "ASX", "year": "2011", "price": 1650000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "ASX", "year": "2012", "price": 2440000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "ASX", "year": "2013", "price": 2300000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "ASX", "year": "2014", "price": 2840000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "ASX", "year": "2015", "price": 2450000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "ASX", "year": "2016", "price": 3100000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "ASX", "year": "2017", "price": 3830000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "ASX", "year": "2018", "price": 3900000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "ASX", "year": "2019", "price": 3850000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "ASX", "year": "2020", "price": 3760000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "ASX", "year": "2025", "price": 8330000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2007", "price": 1270000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2008", "price": 1860000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2009", "price": 1590000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2010", "price": 2250000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2011", "price": 2460000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2012", "price": 2620000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2013", "price": 2620000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2014", "price": 3390000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2015", "price": 2400000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2016", "price": 3210000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2017", "price": 2460000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2018", "price": 3940000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2019", "price": 6130000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2020", "price": 6940000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2025", "price": 17030000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Outlander", "year": "2026", "price": 18130000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2018", "price": 5130000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2019", "price": 5460000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2020", "price": 5870000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2021", "price": 5620000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2022", "price": 7390000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2023", "price": 7170000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2026", "price": 17540000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Space Star", "year": "2014", "price": 1270000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Space Star", "year": "2019", "price": 1780000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Space Star", "year": "2021", "price": 3620000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Space Star", "year": "2022", "price": 3340000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Space Star", "year": "2024", "price": 4390000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Mitsubishi", "model": "Space Star", "year": "2025", "price": 4770000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2010", "price": 2050000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2011", "price": 2300000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2012", "price": 2610000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2014", "price": 2920000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2015", "price": 3240000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2016", "price": 4170000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulia", "year": "2016", "price": 5960000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulia", "year": "2017", "price": 10220000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulia", "year": "2018", "price": 5440000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulia", "year": "2019", "price": 18490000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulia", "year": "2021", "price": 27520000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulia", "year": "2022", "price": 6790000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulia", "year": "2023", "price": 15920000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulia", "year": "2024", "price": 12170000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Giulia", "year": "2026", "price": 24200000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2017", "price": 5860000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2018", "price": 6540000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2019", "price": 6400000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2020", "price": 7930000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2021", "price": 10160000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2022", "price": 10040000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2023", "price": 12110000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2024", "price": 13570000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2025", "price": 13090000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2026", "price": 20860000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "MiTo", "year": "2009", "price": 1310000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "MiTo", "year": "2010", "price": 1110000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "MiTo", "year": "2011", "price": 1580000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "MiTo", "year": "2012", "price": 1410000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "MiTo", "year": "2015", "price": 1620000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "MiTo", "year": "2016", "price": 2530000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Tonale", "year": "2022", "price": 8110000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Tonale", "year": "2023", "price": 8550000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Tonale", "year": "2024", "price": 12760000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Tonale", "year": "2025", "price": 11850000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "autobazar.eu", "brand": "Alfa Romeo", "model": "Tonale", "year": "2026", "price": 14230000.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "1999", "price": 9357990.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2013", "price": 8069890.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 5468002.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 5684520.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 5688190.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 6418480.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 6458848.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 6601970.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 7321251.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 7335930.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 7519420.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 7559421.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 7702910.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 7889703.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 7923098.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 8036862.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 8165305.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 8367144.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 8789171.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 9174133.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2018", "price": 9904790.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2019", "price": 4403393.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2019", "price": 6165264.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2019", "price": 6968950.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2020", "price": 8069890.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2020", "price": 8253380.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2021", "price": 6935922.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2021", "price": 7152440.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2021", "price": 7702910.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2021", "price": 7882363.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2021", "price": 9137802.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2022", "price": 9170830.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2023", "price": 6601970.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2023", "price": 9682400.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2023", "price": 10275440.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2024", "price": 8803850.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC40", "year": "2026", "price": 11706662.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2009", "price": 953781.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2009", "price": 1174336.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2009", "price": 1981692.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2009", "price": 2935840.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2010", "price": 4730372.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2013", "price": 4954230.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2016", "price": 5317540.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2017", "price": 4913862.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2017", "price": 5427634.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2017", "price": 6238293.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2017", "price": 6899224.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2019", "price": 4587250.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2020", "price": 4033110.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2020", "price": 4767070.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2020", "price": 5101022.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2020", "price": 5137720.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2020", "price": 5834982.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2020", "price": 8807153.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2020", "price": 10091950.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2023", "price": 7528595.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2023", "price": 8312097.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2023", "price": 9908460.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2023", "price": 10238742.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2023", "price": 10257091.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2023", "price": 12697508.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2023", "price": 12844300.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC60", "year": "2023", "price": 13574590.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2005", "price": 733960.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2011", "price": 1596363.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2012", "price": 1357826.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2012", "price": 2899142.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2013", "price": 1464250.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2013", "price": 1651043.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2013", "price": 2128484.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2013", "price": 2330323.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2014", "price": 3541357.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2014", "price": 4935881.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2014", "price": 6234990.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2014", "price": 6348754.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2015", "price": 2748680.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2015", "price": 4165223.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2016", "price": 1431222.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2017", "price": 2018390.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2017", "price": 3192726.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2018", "price": 4954230.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2019", "price": 5504333.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2019", "price": 6605640.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2019", "price": 7339233.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2019", "price": 7424005.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2019", "price": 9651574.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2019", "price": 9871762.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2020", "price": 4400090.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2020", "price": 5871313.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2020", "price": 6422150.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2020", "price": 9849743.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2020", "price": 10825543.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2021", "price": 8770822.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2021", "price": 9170830.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2022", "price": 8917614.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2022", "price": 12722096.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2023", "price": 8014843.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "V60", "year": "2023", "price": 9904790.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2001", "price": 623866.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2002", "price": 366980.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2005", "price": 403678.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2007", "price": 770658.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2011", "price": 3119330.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2011", "price": 6234990.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2012", "price": 917450.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2012", "price": 1284430.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2012", "price": 1357826.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2015", "price": 2748680.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2018", "price": 3776224.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2020", "price": 8257050.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2021", "price": 7335930.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2022", "price": 6935922.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2022", "price": 8807153.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "S60", "year": "2024", "price": 11982631.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2004", "price": 1394524.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2005", "price": 917450.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2006", "price": 988644.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2006", "price": 2642256.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2008", "price": 2440417.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2014", "price": 5761586.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2016", "price": 9468084.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2019", "price": 11376380.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2020", "price": 9908460.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2020", "price": 10825910.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2020", "price": 13577893.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2021", "price": 13137517.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2023", "price": 13468533.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Volvo", "model": "XC90", "year": "2024", "price": 18348633.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2010", "price": 2018390.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2011", "price": 1064242.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2011", "price": 1394157.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2011", "price": 2238578.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2011", "price": 2532162.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2012", "price": 2110135.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2012", "price": 2165182.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2013", "price": 2675284.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2013", "price": 2678954.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2016", "price": 2018390.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2016", "price": 4066138.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2017", "price": 3445942.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2017", "price": 4360089.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2018", "price": 3666130.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2018", "price": 3743196.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2018", "price": 4403760.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2019", "price": 5357908.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "ASX", "year": "2020", "price": 5684520.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2009", "price": 2385370.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2010", "price": 2198210.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2011", "price": 2000041.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2011", "price": 2638586.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2013", "price": 2385370.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2013", "price": 3189056.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2015", "price": 2862444.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2015", "price": 3486310.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2015", "price": 4330364.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2016", "price": 2932170.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2016", "price": 4220270.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2016", "price": 4510184.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2017", "price": 5134050.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2018", "price": 5501030.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2019", "price": 7886400.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2020", "price": 7082714.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Outlander", "year": "2021", "price": 7152440.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2018", "price": 5134050.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2018", "price": 6091868.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2019", "price": 3743196.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2020", "price": 5871680.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2022", "price": 6422150.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Eclipse Cross", "year": "2022", "price": 6601970.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "Space Star", "year": "2019", "price": 1321128.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "L200", "year": "2001", "price": 1174336.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "L200", "year": "2005", "price": 2568860.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "L200", "year": "2006", "price": 4000082.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "L200", "year": "2010", "price": 2568860.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "L200", "year": "2012", "price": 3669433.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "L200", "year": "2017", "price": 4954230.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "L200", "year": "2017", "price": 7299232.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "L200", "year": "2017", "price": 8257050.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "L200", "year": "2018", "price": 6968950.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "L200", "year": "2019", "price": 4550552.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Mitsubishi", "model": "L200", "year": "2021", "price": 11372710.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2000", "price": 1431222.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2011", "price": 1284430.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2011", "price": 2018390.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2011", "price": 2568860.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2011", "price": 3853290.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2013", "price": 2014720.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2014", "price": 2455096.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2016", "price": 4844136.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2017", "price": 3302453.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulietta", "year": "2018", "price": 5056984.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulia", "year": "2016", "price": 4220270.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulia", "year": "2016", "price": 5688190.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulia", "year": "2016", "price": 5688190.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulia", "year": "2017", "price": 3299150.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulia", "year": "2017", "price": 3853290.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulia", "year": "2017", "price": 4770740.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulia", "year": "2017", "price": 5761586.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulia", "year": "2018", "price": 5247814.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulia", "year": "2018", "price": 5486351.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulia", "year": "2019", "price": 20550880.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Giulia", "year": "2021", "price": 27523500.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2017", "price": 5798284.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2018", "price": 8367144.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2019", "price": 7302902.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2019", "price": 7339233.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2019", "price": 13027790.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2020", "price": 5688190.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2021", "price": 7152440.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2021", "price": 8036862.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2021", "price": 8183654.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2023", "price": 6972253.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2023", "price": 11005730.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2023", "price": 11739690.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2023", "price": 13831476.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2024", "price": 9541113.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Stelvio", "year": "2026", "price": 20881162.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "MiTo", "year": "2008", "price": 1394524.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "MiTo", "year": "2009", "price": 877082.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "MiTo", "year": "2010", "price": 954148.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "MiTo", "year": "2010", "price": 1082591.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "MiTo", "year": "2010", "price": 2605558.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "MiTo", "year": "2011", "price": 1412873.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "MiTo", "year": "2013", "price": 1027544.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "MiTo", "year": "2013", "price": 1027544.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "MiTo", "year": "2015", "price": 1464250.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "MiTo", "year": "2015", "price": 2422068.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "MiTo", "year": "2016", "price": 2532162.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Tonale", "year": "2023", "price": 7889703.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Tonale", "year": "2024", "price": 7629514.0, "currency": "HUF"}
+{"ts": "2026-12-25T11:43:59Z", "src": "bazos.sk", "brand": "Alfa Romeo", "model": "Tonale", "year": "2025", "price": 9537810.0, "currency": "HUF"}
